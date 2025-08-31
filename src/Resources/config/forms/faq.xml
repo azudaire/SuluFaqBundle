@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<form xmlns="http://schemas.sulu.io/template/template"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://schemas.sulu.io/template/template http://schemas.sulu.io/template/form-1.0.xsd"
+>
+    <key>faq</key>
+    <properties>
+        <property name="ext/faq/title" type="text_area">
+            <meta>
+                <title lang="en">Title</title>
+                <title lang="fr">Titre</title>
+            </meta>
+        </property>
+        <block name="ext/faq/blocks" default-type="faq_item" minOccurs="0">
+            <meta>
+                <title lang="en">Frequently Asked Questions</title>
+                <title lang="fr">Questions Fréquentes</title>
+            </meta>
+            <types>
+                <type name="faq_item">
+                    <properties>
+                        <property name="question" type="text_area">
+                            <meta>
+                                <title lang="en">Question</title>
+                                <title lang="fr">Question</title>
+                            </meta>
+                        </property>
+                        <property name="answer" type="text_editor">
+                            <meta>
+                                <title lang="en">Answer</title>
+                                <title lang="fr">Réponse</title>
+                            </meta>
+                        </property>
+                    </properties>
+                </type>
+            </types>
+        </block>
+    </properties>
+</form>

@@ -1,0 +1,47 @@
+{
+    "name": "waaz/sulu-faq-bundle",
+    "type": "sulu-bundle",
+    "description": "Provide a FAQ section for Sulu CMS",
+    "keywords": [
+        "sulu",
+        "suluCms",
+        "content",
+        "entity",
+        "faq"
+    ],
+    "homepage": "https://github.com/waaz/SuluFaqBundle",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Andde Zudaire"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "jackalope/jackalope-doctrine-dbal": "^1.10 || ^2.0",
+        "sulu/sulu": "^2.6",
+        "symfony/config": "^7.2",
+        "symfony/dependency-injection": "^7.2",
+        "symfony/framework-bundle": "^7.2",
+        "symfony/http-foundation": "^7.2",
+        "symfony/http-kernel": "^7.2",
+        "symfony/serializer": "^7.2",
+        "symfony/twig-bundle": "^7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Waaz\\SuluFaqBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Waaz\\SuluFaqBundle\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
